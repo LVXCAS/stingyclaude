@@ -1,2 +1,2 @@
 # stingyclaude
-if your poor use this skill 
+if youre poor use this skill 
